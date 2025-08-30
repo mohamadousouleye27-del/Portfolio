@@ -63,9 +63,9 @@ body{
   margin-bottom: 15px;
   font-weight: 600;
 }
-
-.section-text h2 span {
+.trait{
   border-bottom: 2px solid #f44336;
+  width: 15%;
 }
 
 .section-text .description {
@@ -88,7 +88,7 @@ body{
   background: #d73225;
 }
 
-/* section Image */
+/* Image */
 .section-img {
   flex: 1;
   display: flex;
